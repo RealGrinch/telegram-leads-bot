@@ -2,7 +2,7 @@
 
 [Русский](README.md) · **English**
 
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![CI](https://github.com/TonyGrey13/telegram-leads-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/TonyGrey13/telegram-leads-bot/actions/workflows/ci.yml)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![CI](https://github.com/RealGrinch/telegram-leads-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/RealGrinch/telegram-leads-bot/actions/workflows/ci.yml)
 
 A client leaves a request in Telegram: name, phone, service, and a comment. The manager gets a lead card right away, can open recent leads and stats, and can export CSV.
 
@@ -50,7 +50,7 @@ Demo service catalog: Telegram bot, web app, automation and scripts, consulting,
 You need Python 3.11+ and a bot token from [@BotFather](https://t.me/BotFather).
 
 ```bash
-git clone https://github.com/TonyGrey13/telegram-leads-bot.git
+git clone https://github.com/RealGrinch/telegram-leads-bot.git
 cd telegram-leads-bot
 python -m venv .venv
 ```

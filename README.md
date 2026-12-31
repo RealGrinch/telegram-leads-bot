@@ -2,7 +2,7 @@
 
 **Русский** · [English](README.en.md)
 
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![CI](https://github.com/TonyGrey13/telegram-leads-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/TonyGrey13/telegram-leads-bot/actions/workflows/ci.yml)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![CI](https://github.com/RealGrinch/telegram-leads-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/RealGrinch/telegram-leads-bot/actions/workflows/ci.yml)
 
 Клиент оставляет заявку в Telegram: имя, телефон, услуга и комментарий. Менеджер сразу получает карточку, может открыть последние заявки, статистику и выгрузить CSV.
 
@@ -50,7 +50,7 @@ flowchart TD
 Нужны Python 3.11+ и токен бота от [@BotFather](https://t.me/BotFather).
 
 ```bash
-git clone https://github.com/TonyGrey13/telegram-leads-bot.git
+git clone https://github.com/RealGrinch/telegram-leads-bot.git
 cd telegram-leads-bot
 python -m venv .venv
 ```
